@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Verifikasi user bisa login dengan credential yang valid dan berhasil masuk ke aplikasi</description>
+   <name>TC001_LoginValid</name>
+   <tag></tag>
+   <comment></comment>
+   <testCaseGuid>0f8a0d11-d02a-468a-b8f1-2c790f86418b</testCaseGuid>
+   <testSteps>
+      <testStep>
+         <description>keywords.LoginValidKeywords.doAll</description>
+         <index>0</index>
+         <keyword>callCustomKeyword</keyword>
+         <customKeywordName>keywords.LoginValidKeywords.doAll</customKeywordName>
+         <enabled>true</enabled>
+         <objectClass>com.kms.katalon.core.testcase.TestStep</objectClass>
+      </testStep>
+   </testSteps>
+</TestCaseEntity>

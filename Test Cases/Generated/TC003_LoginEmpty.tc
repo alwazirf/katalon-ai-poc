@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Verifikasi system menampilkan validasi jika form disubmit tanpa diisi</description>
+   <name>TC003_LoginEmpty</name>
+   <tag></tag>
+   <comment></comment>
+   <testCaseGuid>c7ce6e2d-1d1e-4a43-8298-adb92f816277</testCaseGuid>
+   <testSteps>
+      <testStep>
+         <description>keywords.LoginEmptyKeywords.doAll</description>
+         <index>0</index>
+         <keyword>callCustomKeyword</keyword>
+         <customKeywordName>keywords.LoginEmptyKeywords.doAll</customKeywordName>
+         <enabled>true</enabled>
+         <objectClass>com.kms.katalon.core.testcase.TestStep</objectClass>
+      </testStep>
+   </testSteps>
+</TestCaseEntity>

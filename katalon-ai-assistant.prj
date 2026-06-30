@@ -3,13 +3,13 @@
    <description></description>
    <name>Katalon AI Assistant</name>
    <tag></tag>
-   <UUID>5ae49ecf-af6c-4952-9f80-2d9b21d44b49</UUID>
-   <freeLicense>false</freeLicense>
+   <UUID>d5fd48cb-d786-4d67-a8be-46996463b891</UUID>
+   <freeLicense>true</freeLicense>
    <migratedVersion>5.9.0</migratedVersion>
    <modifiedEdition>ENTERPRISE</modifiedEdition>
-   <modifiedVersion>9.5.0</modifiedVersion>
+   <modifiedVersion>11.2.1</modifiedVersion>
    <pageLoadTimeout>0</pageLoadTimeout>
-   <projectFileLocation>/Users/huyen.nguyen/Katalon Studio/Katalon AI Assistant/katalon-ai-assistant.prj</projectFileLocation>
+   <projectFileLocation>/Users/alwazirfitrah/Katalon Studio/katalon-ai-poc/katalon-ai-assistant.prj</projectFileLocation>
    <sourceContent>
       <sourceFolderList>
          <sourceFolderConfiguration>

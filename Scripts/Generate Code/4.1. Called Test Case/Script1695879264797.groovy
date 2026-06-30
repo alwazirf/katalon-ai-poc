@@ -23,12 +23,12 @@ import org.openqa.selenium.Keys as Keys
  */
 WebUI.openBrowser(GlobalVariable.G_SiteURL)
 
-WebUI.click(findTestObject('Page_CuraHomepage/btn_MakeAppointment'))
+WebUI.click(findTestObject('null'))
 
-WebUI.setText(findTestObject('Page_Login/txt_UserName'), Username)
+WebUI.setText(findTestObject('null'), Username)
 
-WebUI.setText(findTestObject('Page_Login/txt_Password'), Password)
+WebUI.setText(findTestObject('null'), Password)
 
-WebUI.click(findTestObject('Page_Login/btn_Login'))
+WebUI.click(findTestObject('null'))
 
-WebUI.verifyElementPresent(findTestObject('Page_CuraAppointment/div_Appointment'), 0)
+WebUI.verifyElementPresent(findTestObject('null'), 0)

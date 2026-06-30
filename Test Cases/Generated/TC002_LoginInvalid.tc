@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Verifikasi system menolak login dengan credential yang salah dan tetap di halaman login</description>
+   <name>TC002_LoginInvalid</name>
+   <tag></tag>
+   <comment></comment>
+   <testCaseGuid>3f268b28-7804-4d37-a5f4-bb2e06d560b7</testCaseGuid>
+   <testSteps>
+      <testStep>
+         <description>keywords.LoginInvalidKeywords.doAll</description>
+         <index>0</index>
+         <keyword>callCustomKeyword</keyword>
+         <customKeywordName>keywords.LoginInvalidKeywords.doAll</customKeywordName>
+         <enabled>true</enabled>
+         <objectClass>com.kms.katalon.core.testcase.TestStep</objectClass>
+      </testStep>
+   </testSteps>
+</TestCaseEntity>
